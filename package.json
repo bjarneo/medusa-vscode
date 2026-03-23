@@ -1,0 +1,25 @@
+{
+    "name": "medusa-omarchy",
+    "displayName": "Medusa Omarchy",
+    "description": "Medusa color theme for Omarchy",
+    "publisher": "Bjarne",
+    "version": "1.0.0",
+    "engines": {
+        "vscode": "^1.70.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/bjarneo/medusa-vscode"
+    },
+    "license": "MIT",
+    "categories": ["Themes"],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Medusa",
+                "uiTheme": "vs-dark",
+                "path": "./themes/medusa-color-theme.json"
+            }
+        ]
+    }
+}
